@@ -1,0 +1,20 @@
+{
+  "target_year": 2024,
+  "wells_in_round": 7195,
+  "saline_in_round": 536,
+  "new_wells": 2116,
+  "revisited_wells": 5079,
+  "first_exceedances": 79,
+  "block_dispersion": 1.6560155987926481,
+  "blocks": 41,
+  "median_nn_km": 1.5122823133414822,
+  "repeats_forward": 10,
+  "repeats_spatial": 5,
+  "buffers_km": [
+    0,
+    10,
+    25
+  ],
+  "block_deg": 0.5,
+  "quick_test": false
+}
