@@ -27,7 +27,7 @@ code/
   notebooks/                      the same four steps as Colab notebooks (.ipynb)
 figures/
   figstyle.py                     shared paths, style and map helpers
-  fig01_ ... fig12_*.py           one script per manuscript figure; output goes to figures/output/
+  fig03_ ... fig12_*.py           one script per data figure of the manuscript; output goes to figures/output/
 data/
   CGWB_wells_India_2019_2024_v1.csv   cleaned CGWB records (input of step 1)
   ne_10m_land.geojson                 Natural Earth 1:10m land polygons (public domain), used for maps
@@ -36,7 +36,6 @@ results/
   monte_carlo/   convergence, variance split, importance, draws by rainfall year, surface sensitivity,
                  draws/draws_model_01..20.npy (100 draws × 7,892 coastal wells each, float32)
   validation/    forward test (scores, curves, predictions), spatial test, rainfall direction, well matching
-  figures/       the twelve manuscript figures (600 dpi PNG)
 ```
 
 ## Running the analysis
@@ -57,10 +56,10 @@ pip install -r requirements.txt
 
 ```
 python figures/fig07_risk_map.py          # one figure
-for f in figures/fig[0-9]*.py; do python "$f"; done   # all twelve
+for f in figures/fig[0-9]*.py; do python "$f"; done   # all ten
 ```
 
-The scripts read only the files in `data/` and `results/`. Figure 10 interpolates the well risks onto a 0.025° grid and takes one to two minutes. The figures in `results/figures/` are the versions used in the manuscript; regenerated figures can differ slightly in font rendering where TeX Gyre Termes is not installed.
+The scripts read only the files in `data/` and `results/`. Figure 10 interpolates the well risks onto a 0.025° grid and takes one to two minutes. Figures can differ slightly in font rendering where TeX Gyre Termes is not installed.
 
 ## Data sources
 
